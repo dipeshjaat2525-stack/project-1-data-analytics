@@ -50,4 +50,4 @@ python clean_data.py
 ```
 
 ## Author
-Deepanshu singh— Data Analytics Intern Project 1
+Dipesh — Data Analytics Intern Project 1
